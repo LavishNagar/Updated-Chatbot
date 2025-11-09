@@ -12,6 +12,8 @@ export default function LoginForm({ onClose }) {
     e.preventDefault();
     try {
       const res = await axios.post(`${API_BASE}/auth/login`, { email, password });
+      console.log("login data",email);
+      console.log("login data",password);
       if (res.data && res.data.token && res.data.user) {
         login(res.data.token, res.data.user);
         alert('Logged in');
@@ -21,7 +23,7 @@ export default function LoginForm({ onClose }) {
       }
     } catch (err) {
       console.error(err);
-      alert(err.response?.data?.error || 'Login failed');
+      // alert('Login failed');
     }
   }
 

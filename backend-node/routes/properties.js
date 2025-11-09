@@ -8,7 +8,7 @@ const auth = require('../middleware/auth');
 require('dotenv').config();
 
 const router = express.Router();
-const PYTHON_API = (process.env.PYTHON_API || 'http://localhost:5000').replace(/\/+$/, '');
+const PYTHON_API = (process.env.PYTHON_API || 'http://localhost:8000').replace(/\/+$/, '');
 
 // load JSON data (three files)
 const basics = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'property_basics.json')));

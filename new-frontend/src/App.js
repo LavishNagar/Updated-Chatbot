@@ -13,7 +13,7 @@ function App() {
       <Navbar />
       <main className="container">
         <Routes>
-          <Route path="/" element={<ChatbotPage />} />
+          <Route path="/" element={<ChatbotPage />} /> 
           <Route path="/login" element={<LoginPage />} />
           <Route path="/signup" element={<SignupPage />} />
         </Routes>

@@ -11,3 +11,8 @@ export default function PropertyList({ properties = [], onSave, onPredict }) {
     </div>
   );
 }
+
+
+
+
+
